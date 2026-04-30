@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1795162_visito_0.admin" name="x_1795162_visito_0.admin">af9a8eb5c32843105a08b70d050131c3</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-30 06:18:41</sys_created_on>
+        <sys_id>6f9a8eb5c32843105a08b70d050131c8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>af9a8eb5c32843105a08b70d050131c3</sys_name>
+        <sys_package display_value="Visitor Pass" source="x_1795162_visito_0">db9a8eb5c32843105a08b70d05013173</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Pass">db9a8eb5c32843105a08b70d05013173</sys_scope>
+        <sys_update_name>sys_embedded_help_role_6f9a8eb5c32843105a08b70d050131c8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-30 06:18:41</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
